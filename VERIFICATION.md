@@ -6,7 +6,7 @@ Record of the local setup and public repository upload. Company PC Copilot and B
 - Copilot product / web reference setting: Not checked; requires the company PC environment
 - Blender version / execution: Not checked; Blender was not launched
 - Public GitHub repository: https://github.com/Nogimetoto/blender-material
-- Commit: `b77c8a5` (`Add five test materials`)
+- Material upload commit: `b77c8a5` (`Add five test materials`)
 - Uploaded: 43 files, approximately 92.5 MB total; five catalog entries (one original synthetic test and four ambientCG CC0 materials)
 - Security / licensing: No credentials or private repository data included. Poliigon files were excluded. The four ambientCG USD files identify their source and CC0 1.0 license.
 
@@ -31,3 +31,4 @@ Record of the local setup and public repository upload. Company PC Copilot and B
 - Remote README, catalog, and ambientCG USD file were fetched from the public repository.
 - Remote test PNG base64 matched the local file byte-for-byte.
 - The local repository is clean after pushing the upload commit.
+
