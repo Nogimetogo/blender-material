@@ -1,0 +1,45 @@
+{
+  "version": "1.0",
+  "materials": [
+    {
+      "id": "MAT-001",
+      "name": "Test Concrete",
+      "category": "Concrete",
+      "source": "materials/concrete.json",
+      "generator": "scripts/create_material.py",
+      "license": "Original test data"
+    },
+    {
+      "id": "MAT-002",
+      "name": "Fabric026",
+      "category": "Fabric",
+      "source": "materials/ambientcg/Fabric026_1K-JPG",
+      "license": "CC0-1.0",
+      "source_url": "https://ambientcg.com/a/Fabric026"
+    },
+    {
+      "id": "MAT-003",
+      "name": "Fence008A",
+      "category": "Surface",
+      "source": "materials/ambientcg/Fence008A_2K-JPG",
+      "license": "CC0-1.0",
+      "source_url": "https://ambientcg.com/a/Fence008A"
+    },
+    {
+      "id": "MAT-004",
+      "name": "Metal029",
+      "category": "Metal",
+      "source": "materials/ambientcg/Metal029_2K-JPG",
+      "license": "CC0-1.0",
+      "source_url": "https://ambientcg.com/a/Metal029"
+    },
+    {
+      "id": "MAT-005",
+      "name": "WoodFloor051",
+      "category": "Wood",
+      "source": "materials/ambientcg/WoodFloor051_4K-JPG",
+      "license": "CC0-1.0",
+      "source_url": "https://ambientcg.com/a/WoodFloor051"
+    }
+  ]
+}

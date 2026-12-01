@@ -1,0 +1,15 @@
+{
+  "id": "MAT-001",
+  "name": "Test Concrete",
+  "base_color": [
+    0.42,
+    0.38,
+    0.34,
+    1.0
+  ],
+  "roughness": 0.78,
+  "metallic": 0.0,
+  "noise_scale": 45.0,
+  "bump_strength": 0.25,
+  "bump_distance": 0.02
+}
